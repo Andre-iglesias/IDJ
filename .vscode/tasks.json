@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build (SDL2 g++)",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "-lc",
+        "g++ -std=c++17 main.cpp -o sdlmenu $(sdl2-config --cflags --libs) -lSDL2_ttf"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$gcc"
+    }
+  ]
+}
